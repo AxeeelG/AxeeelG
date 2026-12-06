@@ -30,6 +30,9 @@ Desarrollador en formación con enfoque en Java Full Stack. Me interesa construi
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AxeeelG&show_icons=true&hide_border=true&bg_color=0d1117&title_color=9cceaa&text_color=d5b78b&icon_color=438b63" alt="Estadísticas de GitHub" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxeeelG&layout=compact&hide_border=true&bg_color=0d1117&title_color=9cceaa&text_color=d5b78b" alt="Lenguajes de repositorios" />
 </div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AxeeelG/AxeeelG/output/github-snake.svg" alt="Animación de contribuciones de GitHub"/>
+</p>---
 
 ### `> Conecta conmigo`
 
